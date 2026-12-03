@@ -1,0 +1,744 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Shaik Karishma | Professional Resume</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        :root {
+            --navy: #142b4a;
+            --blue: #2864a5;
+            --light: #eaf1f9;
+            --white: #ffffff;
+            --text: #263247;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f7fb;
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        /* Navigation */
+
+        nav {
+            background: var(--navy);
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        nav h2 {
+            color: white;
+            letter-spacing: 1px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #8dc5ff;
+        }
+
+        /* Hero Section */
+
+        .hero {
+            min-height: 450px;
+            background: linear-gradient(120deg, #142b4a, #2864a5);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 12px;
+        }
+
+        .hero h3 {
+            font-weight: 400;
+            color: #d8e8ff;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            max-width: 650px;
+            color: #e5edf8;
+        }
+
+        .buttons {
+            margin-top: 28px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 11px 25px;
+            margin: 6px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 600;
+            cursor: pointer;
+            border: 1px solid white;
+            font-size: 14px;
+        }
+
+        .primary {
+            background: white;
+            color: var(--navy);
+        }
+
+        .secondary {
+            color: white;
+            background: transparent;
+        }
+
+        /* Common Sections */
+
+        section {
+            max-width: 1050px;
+            margin: auto;
+            padding: 65px 25px;
+        }
+
+        .section-title {
+            font-size: 29px;
+            color: var(--navy);
+            margin-bottom: 28px;
+            border-bottom: 3px solid var(--blue);
+            display: inline-block;
+            padding-bottom: 6px;
+        }
+
+        /* Summary */
+
+        .about {
+            text-align: center;
+        }
+
+        .about p {
+            max-width: 850px;
+            margin: auto;
+            color: #596579;
+            text-align: justify;
+        }
+
+        /* Cards */
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 18px rgba(0,0,0,0.06);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: var(--blue);
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #596579;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        /* Skills */
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            background: var(--light);
+            color: var(--navy);
+            padding: 9px 18px;
+            border-radius: 5px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .skill-heading {
+            margin: 22px 0 12px;
+            color: var(--navy);
+        }
+
+        /* Certifications */
+
+        .certifications p {
+            margin: 12px 0;
+            color: #596579;
+        }
+
+        /* Contact */
+
+        .contact {
+            background: var(--navy);
+            color: white;
+            text-align: center;
+            max-width: 100%;
+        }
+
+        .contact .section-title {
+            color: white;
+        }
+
+        .contact a {
+            color: #a9d2ff;
+            text-decoration: none;
+        }
+
+        .contact p {
+            margin: 12px 0;
+        }
+
+        /* Footer */
+
+        footer {
+            background: #0c1c31;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 13px;
+        }
+
+        /* Mobile Responsive */
+
+        @media(max-width: 700px) {
+
+            nav {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav div {
+                display: flex;
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 12px;
+            }
+
+            nav a {
+                margin: 0;
+                font-size: 12px;
+            }
+
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 45px 20px;
+            }
+        }
+
+        /* Print Resume */
+
+        @media print {
+
+            nav,
+            .buttons,
+            footer {
+                display: none;
+            }
+
+            body {
+                background: white;
+                color: black;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 35px 15px;
+                background: white;
+                color: black;
+            }
+
+            .hero h1,
+            .hero h3,
+            .hero p {
+                color: black;
+            }
+
+            section {
+                padding: 20px;
+                break-inside: avoid;
+            }
+
+            .card {
+                box-shadow: none;
+                border: 1px solid #ddd;
+            }
+
+            .contact {
+                background: white;
+                color: black;
+            }
+
+            .contact .section-title,
+            .contact a {
+                color: black;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+
+    <nav>
+        <h2>KARISHMA</h2>
+
+        <div>
+            <a href="#about">Summary</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#certifications">Certifications</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+
+    <header class="hero">
+
+        <h1>Shaik Karishma</h1>
+
+        <h3>Computer Science & Engineering Student</h3>
+
+        <p>
+            Passionate about programming, technology,
+            innovation and building creative solutions
+            for real-world problems.
+        </p>
+
+        <div class="buttons">
+
+            <a href="#projects" class="btn primary">
+                View My Projects
+            </a>
+
+            <button onclick="window.print()" class="btn secondary">
+                Download / Print Resume
+            </button>
+
+        </div>
+
+    </header>
+
+
+    <!-- Professional Summary -->
+
+    <section id="about" class="about">
+
+        <h2 class="section-title">Professional Summary</h2>
+
+        <p>
+            Enthusiastic Computer Science and Engineering student
+            with a strong foundation in programming, web technologies,
+            and object-oriented programming. Familiar with C, Python,
+            Core Java, HTML, CSS, JavaScript, and MySQL, with exposure
+            to Generative AI, Cybersecurity, and Flutter UI development.
+            Possess good problem-solving, teamwork, and communication
+            skills. Eager to learn new technologies and apply technical
+            knowledge to real-world projects while building a successful
+            career in the IT industry.
+        </p>
+
+    </section>
+
+
+    <!-- Education -->
+
+    <section id="education">
+
+        <h2 class="section-title">Education</h2>
+
+        <div class="grid">
+
+            <div class="card">
+
+                <h3>B.Tech - Computer Science & Engineering</h3>
+
+                <p>KITS Akshar Institute of Technology</p>
+
+                <p>2023 - Present</p>
+
+                <p><b>CGPA: 8.05/10</b></p>
+
+                <p>Guntur, Andhra Pradesh</p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Intermediate - MPC</h3>
+
+                <p>Sri Chaitanya Junior College</p>
+
+                <p>2021 - 2023</p>
+
+                <p><b>CGPA: 9.05/10</b></p>
+
+                <p>Guntur, Andhra Pradesh</p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>SSC</h3>
+
+                <p>Sri Sathya Sai Vidhya Vihar</p>
+
+                <p>2019 - 2020</p>
+
+                <p><b>CGPA: 7.80/10</b></p>
+
+                <p>Guntur, Andhra Pradesh</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Technical Skills -->
+
+    <section id="skills">
+
+        <h2 class="section-title">Technical Skills</h2>
+
+        <h3 class="skill-heading">Programming Languages</h3>
+
+        <div class="skills">
+            <span class="skill">C</span>
+            <span class="skill">Python</span>
+            <span class="skill">Core Java</span>
+        </div>
+
+
+        <h3 class="skill-heading">Web Development</h3>
+
+        <div class="skills">
+            <span class="skill">HTML</span>
+            <span class="skill">CSS</span>
+            <span class="skill">JavaScript (Basics)</span>
+        </div>
+
+
+        <h3 class="skill-heading">Database</h3>
+
+        <div class="skills">
+            <span class="skill">MySQL (Basics)</span>
+            <span class="skill">SQLite</span>
+        </div>
+
+
+        <h3 class="skill-heading">AI / ML</h3>
+
+        <div class="skills">
+            <span class="skill">TensorFlow</span>
+            <span class="skill">Keras</span>
+            <span class="skill">Scikit-learn</span>
+            <span class="skill">NumPy</span>
+            <span class="skill">OpenCV</span>
+        </div>
+
+
+        <h3 class="skill-heading">Cloud / DevOps</h3>
+
+        <div class="skills">
+            <span class="skill">AWS S3</span>
+            <span class="skill">CloudFront</span>
+            <span class="skill">IAM</span>
+            <span class="skill">Git</span>
+            <span class="skill">GitHub</span>
+        </div>
+
+
+        <h3 class="skill-heading">Tools & Core Concepts</h3>
+
+        <div class="skills">
+            <span class="skill">VS Code</span>
+            <span class="skill">Data Structures</span>
+            <span class="skill">Object-Oriented Programming</span>
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+
+    <section id="projects">
+
+        <h2 class="section-title">Projects & Training</h2>
+
+        <div class="grid">
+
+
+            <div class="card">
+
+                <h3>Generative AI Engineering</h3>
+
+                <p><b>Blackbucks / IIDT</b></p>
+
+                <p>
+                    Completed a project-based Generative AI
+                    Engineering program focused on understanding
+                    and applying emerging generative AI concepts.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Cybersecurity Project</h3>
+
+                <p><b>Blackbucks / IIDT</b></p>
+
+                <p>
+                    Completed a cybersecurity project applying
+                    foundational cybersecurity concepts and
+                    security practices.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>User Interface Design using Flutter</h3>
+
+                <p><b>Syncronota Technologies Pvt. Ltd.</b></p>
+
+                <p>
+                    Developed user interface designs using Flutter
+                    and gained practical exposure to UI development.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Technical Hackathon</h3>
+
+                <p><b>Syncronota Technologies Pvt. Ltd.</b></p>
+
+                <p>
+                    Participated in technical activities involving
+                    collaborative problem-solving, teamwork and
+                    practical technology-based learning.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Generative AI Learning Program</h3>
+
+                <p><b>Next Chapter</b></p>
+
+                <p>
+                    Completed a Generative AI learning program
+                    focused on foundational knowledge of artificial
+                    intelligence and emerging technologies.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Certifications -->
+
+    <section id="certifications">
+
+        <h2 class="section-title">Certifications</h2>
+
+        <div class="card certifications">
+
+            <p>
+                ✓ Generative AI Engineering and Cybersecurity
+                - Blackbucks, IIDT
+            </p>
+
+            <p>
+                ✓ Next Chapter Generative AI
+            </p>
+
+            <p>
+                ✓ User Interface Design using Flutter Workshop
+                - Syncronota Technologies Pvt. Ltd.
+            </p>
+
+            <p>
+                ✓ Technical Hackathon
+                - Syncronota Technologies Pvt. Ltd.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Soft Skills -->
+
+    <section id="strengths">
+
+        <h2 class="section-title">Soft Skills</h2>
+
+        <div class="skills">
+
+            <span class="skill">Problem Solving</span>
+            <span class="skill">Leadership</span>
+            <span class="skill">Teamwork</span>
+            <span class="skill">Flexibility</span>
+            <span class="skill">Communication</span>
+
+        </div>
+
+
+        <h3 class="skill-heading">Languages</h3>
+
+        <p>Telugu | English | Hindi</p>
+
+
+        <h3 class="skill-heading">Career Interests</h3>
+
+        <p>
+            Software Development |
+            Full Stack Development |
+            AI / ML |
+            Cloud Computing |
+            Cybersecurity
+        </p>
+
+    </section>
+
+
+    <!-- Contact -->
+
+    <section id="contact" class="contact">
+
+        <h2 class="section-title">Contact Me</h2>
+
+        <p><b>Shaik Karishma</b></p>
+
+        <p>Guntur, Andhra Pradesh</p>
+
+        <p>
+            Email:
+            <a href="mailto:karisham28sk@gmail.com">
+                karisham28sk@gmail.com
+            </a>
+        </p>
+
+        <p>
+            Phone:
+            <a href="tel:+919951510284">
+                +91 9951510284
+            </a>
+        </p>
+
+        <p>
+            Let's connect and explore opportunities!
+        </p>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Shaik Karishma | Professional Portfolio
+        </p>
+
+        <p>
+            Designed using HTML, CSS & JavaScript
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+
+    <script>
+
+        document.querySelectorAll('nav a').forEach(link => {
+
+            link.addEventListener('click', function(event) {
+
+                event.preventDefault();
+
+                const target = document.querySelector(
+                    this.getAttribute('href')
+                );
+
+                target.scrollIntoView({
+                    behavior: 'smooth'
+                });
+
+            });
+
+        });
+
+    </script>
+
+</body>
+
+</html>
